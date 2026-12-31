@@ -59,14 +59,14 @@ The change to each workflow is small ([full example](examples/nightly.yml)):
 
 ## Before you install
 
-- **It can't read your code.** The App asks for Actions, read and write, and to read your email address.
+- **It asks for Actions, not your files.** GitHub's Actions permission also covers logs and artifacts, which can include code. Tockodile only starts runs and checks how they went. It reads your email address too. [What it can access](https://github.com/JacobDavidAlcock/tockodile#what-it-can-access).
 - **GitHub's runners can still queue.** Tockodile sends the start request on time, but can't promise when a runner picks it up.
 - **It's free at the moment.** Team pricing will come later. Your own projects stay free.
 - **You may not need it.** If your schedules already run on time, keep GitHub's. [When to use it](https://tockodile.com/when-to-use).
 
 ## What's open source
 
-The skill, plugin and examples here are under the [MIT licence](LICENSE). The Tockodile service is closed source. The name, logo and crocodiles aren't covered by the licence.
+The skill, plugin and examples here are under the [MIT licence](LICENSE). The service itself is in [its own repository](https://github.com/JacobDavidAlcock/tockodile), under the AGPL-3.0, and you can host your own copy. The name, logo and crocodiles aren't covered by the licence.
 
 Improvements are welcome, even to a single sentence. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
