@@ -1,0 +1,17 @@
+name: Something isn't working
+description: A problem with the skill, the plugin or Tockodile itself
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Leave out keys, webhook URLs and the names of private repositories. For a security problem, email hello@tockodile.com instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Which agent or MCP client?
+      placeholder: Claude Code 2.1

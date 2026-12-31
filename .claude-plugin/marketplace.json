@@ -1,0 +1,14 @@
+{
+  "name": "tockodile",
+  "owner": { "name": "Tockodile" },
+  "metadata": { "description": "Start scheduled GitHub Actions workflows on time." },
+  "plugins": [
+    {
+      "name": "tockodile",
+      "source": "./plugins/tockodile",
+      "description": "Start scheduled GitHub Actions workflows on time, with Slack or Discord alerts if one doesn't run.",
+      "homepage": "https://tockodile.com",
+      "keywords": ["github-actions", "cron", "schedule", "workflow", "alerts"]
+    }
+  ]
+}

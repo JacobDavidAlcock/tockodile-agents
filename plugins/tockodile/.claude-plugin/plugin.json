@@ -1,0 +1,14 @@
+{
+  "name": "tockodile",
+  "version": "1.0.0",
+  "description": "Start scheduled GitHub Actions workflows on time, with Slack or Discord alerts if one doesn't run.",
+  "author": { "name": "Tockodile", "url": "https://tockodile.com" },
+  "license": "MIT",
+  "repository": "https://github.com/JacobDavidAlcock/tockodile-agents",
+  "homepage": "https://tockodile.com",
+  "keywords": ["github-actions", "cron", "schedule", "workflow", "alerts"],
+  "documentationUrl": "https://tockodile.com/agents",
+  "supportUrl": "https://tockodile.com/contact",
+  "privacyPolicyUrl": "https://tockodile.com/privacy",
+  "termsOfServiceUrl": "https://tockodile.com/terms"
+}

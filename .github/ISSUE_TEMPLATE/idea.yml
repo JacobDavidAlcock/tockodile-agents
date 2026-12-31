@@ -1,0 +1,9 @@
+name: Idea
+description: Something you'd like Tockodile, the skill or the plugin to do
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and what would it help you do?
+    validations:
+      required: true

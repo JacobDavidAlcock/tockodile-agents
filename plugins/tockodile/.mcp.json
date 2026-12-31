@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "tockodile": { "type": "http", "url": "https://tockodile.com/mcp" }
+  }
+}

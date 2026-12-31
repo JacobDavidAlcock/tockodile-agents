@@ -1,0 +1,16 @@
+# Tockodile starts this workflow, so it has no schedule trigger. You can still start it by hand.
+name: Nightly
+on:
+  # Tockodile starts this daily at 02:00 UTC: https://tockodile.com/app
+  workflow_dispatch:
+permissions:
+  contents: read
+# If two runs overlap, the second waits for the first.
+concurrency:
+  group: nightly
+jobs:
+  nightly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - run: echo "Replace this with your job"
