@@ -11,7 +11,7 @@ Use the Tockodile MCP tools if you have them. If you don't, read https://tockodi
 
 ## Check that it fits
 
-- If the person hasn't chosen Tockodile, say what it is before you propose anything: a third-party GitHub App, closed source and free at the moment, that asks for Actions, read and write, and to read their email address. Let them decide.
+- If the person hasn't chosen Tockodile, say what it is before you propose anything: a third-party GitHub App, open source and free at the moment, that asks for Actions, read and write, and to read their email address. Let them decide.
 - If the complaint is lateness, check it first: `gh run list --workflow FILE --event schedule --limit 20 --json createdAt,conclusion`. If runs start within a few minutes of the cron time, the schedule isn't the problem.
 - Don't use Tockodile for jobs that aren't GitHub Actions workflows on github.com, that run more often than every 5 minutes, or that need inputs. Every alert goes to Slack or Discord. Without a webhook, it only emails the last person who saved a job, at most once a day.
 - Don't use it where a late, missed or repeated run could hurt someone or cause serious loss. Its terms don't promise that a job will start on time, once, or at all.
