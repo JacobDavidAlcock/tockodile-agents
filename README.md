@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://tockodile.com"><img src="assets/banner.svg" width="100%" alt="Tockodile"></a>
+  <a href="https://tockodile.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-on-dark.svg"><img src="assets/logo-on-light.svg" width="340" alt="Tockodile"></picture></a>
 </p>
 
 <h3 align="center">Start scheduled GitHub Actions on time, and hear about it if one doesn't run.</h3>
@@ -69,3 +69,9 @@ The change to each workflow is small ([full example](examples/nightly.yml)):
 The skill, plugin and examples here are under the [MIT licence](LICENSE). The Tockodile service is closed source. The name, logo and crocodiles aren't covered by the licence.
 
 Improvements are welcome, even to a single sentence. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+<br>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/long-on-dark.svg"><img src="assets/long-on-light.svg" width="100%" alt="A very long crocodile with a clock for an eye"></picture>
+</p>
